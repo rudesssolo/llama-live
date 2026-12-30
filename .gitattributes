@@ -1,0 +1,4 @@
+# The script is kept byte for byte (ASCII, CRLF), as tested.
+*.ps1 -text
+*.md text
+*.png binary
